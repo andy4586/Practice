@@ -1,0 +1,99 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+}
+
+nav {
+  background-color: #222;
+  padding: 3rem;
+  font-size: 2.1rem;
+  font-weight: 700;
+  color: rgb(0, 0, 0);
+}
+
+nav ul {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  margin: 0;
+  padding: 0;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+}
+
+.hero {
+  padding: 2rem;
+  text-align: center;
+  background-color: #f0f0f0;
+}
+
+.hero .btn {
+  display: inline-block;
+  margin-top: 1rem;
+  padding: 0.5rem 1rem;
+  background: #222;
+  color: white;
+  text-decoration: none;
+}
+
+.product {
+  display: flex;
+  flex-wrap: wrap; /* Allows wrapping on small screens */
+  justify-content: center;
+  gap: 2rem; /* Adds spacing between cards */
+  padding: 2rem;
+}
+
+.product-card {
+  background-color: #ffffff;
+  border: 1px solid #ccc;
+  padding: 1rem;
+  width: 250px; /* Fixed width for side-by-side layout */
+  text-align: center;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  transition: transform 0.3s;
+}
+
+.product-card:hover {
+  transform: scale(1.03); /* Optional hover effect */
+}
+
+.product-card img {
+  width: 100%;
+  height: 200px; /* Set fixed height */
+  object-fit: cover; /* Keep aspect ratio */
+  margin-bottom: 1rem;
+}
+
+.contact form {
+  display: flex;
+  flex-direction: column;
+  max-width: 400px;
+  margin: auto;
+  gap: 1rem;
+}
+
+.contact input, .contact textarea {
+  padding: 0.5rem;
+  font-size: 1rem;
+}
+
+.contact button {
+  padding: 0.7rem;
+  background-color: #222;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+footer {
+  background-color: #222;
+  color: white;
+  text-align: center;
+  padding: 1rem;
+  margin-top: 8em
+}
